@@ -1,0 +1,2 @@
+# Verified in this project's Python 3.13 virtual environment.
+mcp==2.1.1

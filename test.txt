@@ -1,0 +1,2 @@
+Model Context Protocol lets an AI client discover and call capabilities exposed by a server.
+This file is intentionally inside the project directory so the file tools can read it safely.
